@@ -42,7 +42,7 @@ Both Chi-Square and One-Way ANOVA return p-values to determine whether there is 
 
 <p align="center">
 <br />
-<img width="450" height="450" alt="image" src="<img width="589" height="590" alt="figure_4" src="https://github.com/user-attachments/assets/04fcde4a-f6a2-40ad-8df3-59521bbb26ae" />
+<img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/04fcde4a-f6a2-40ad-8df3-59521bbb26ae" />
 "/>
 </p>
 
