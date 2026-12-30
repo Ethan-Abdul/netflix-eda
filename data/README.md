@@ -1,4 +1,4 @@
-# Dataset Overview: Netflix Catalogue EDA
+# Dataset Overview - Netflix Catalogue EDA
 
 This document describes the source data, schema, and preprocessing plan for the Netflix catalogue exploratory data analysis (EDA) project.
 
@@ -7,7 +7,7 @@ This document describes the source data, schema, and preprocessing plan for the 
 * **Dimensions:** 7,789 rows x 11 columns
 * **Data types:** All columns are initially stored as objects (`object` / strings) and require targeted type conversions before EDA (for example, parsing dates and durations)
 * **Completeness:** Most columns contain 7,789 non-null entries; missing values occur in `Director`, `Cast`, `Country`, `Release_Date`, and `Rating`
-* **Sample preview:** Observed in `df.head()`, entries use identifiers such as `s1`–`s5` and formats such as `4 Seasons` or `93 min` for `Duration`
+* **Sample preview:** Observed in `df.head()`, entries use identifiers such as `s1`-`s5` and formats such as `4 Seasons` or `93 min` for `Duration`
 
 ## Schema
 
