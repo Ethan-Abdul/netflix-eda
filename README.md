@@ -43,14 +43,13 @@ Both Chi-Square and One-Way ANOVA return p-values to determine whether there is 
 <p align="center">
 <br />
 <img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/04fcde4a-f6a2-40ad-8df3-59521bbb26ae" />
-"/>
 </p>
 
 <h3>2. The US Dominates as the Leading Region in Netflix Releases</h3>
 
 <p align="center">
 <br />
-<img width="859" height="547" alt="image" src="https://github.com/user-attachments/assets/baf7bac7-63a8-4bb8-8133-f3a7baa7c62a" />
+<img width="859" height="547" alt="figure_8a" src="https://github.com/user-attachments/assets/04a5f715-333e-41c1-a434-6b8d277672f6" />
 </p>
 
 <h3>3. Catering to Younger Audiences after a Historic Mature-Audience Focus</h3>
@@ -59,10 +58,10 @@ Both Chi-Square and One-Way ANOVA return p-values to determine whether there is 
  <br />
   <tr>
     <td width="50%">
-      <img width="850" height="547" alt="image" src="https://github.com/user-attachments/assets/cdecf8fb-0796-403e-a0aa-be089c1d3642" />
+      <img width="850" height="547" alt="figure_15a" src="https://github.com/user-attachments/assets/66c515f2-7341-4fd6-8000-539817bfd2e8" />
     </td>
     <td width="50%">
-      <img width="850" height="547" alt="image" src="https://github.com/user-attachments/assets/ff2cbbf9-4cfb-412d-b7b6-806d83387f6d" />
+      <img width="850" height="547" alt="figure_15b" src="https://github.com/user-attachments/assets/4763fe51-1f20-4973-9e7c-f100352bb10d" />
     </td>
   </tr>
 </table>
@@ -102,7 +101,7 @@ Implications:
 
 <h3>2. One-Way ANOVA: Netflix's reliance on High Content Output to Mitigate Churn</h3>
 
-The One-Way ANOVA is a statistical test used to determine whether there are statistically significant differences among the means of three or more independent groups. For this analysis, the One-Way ANOVA was conducted to evaluate whether monthly content release volume significantly impacts subscriber churn in the subsequent month.
+The One-way ANOVA is a statistical test used to determine whether three or more independent groups differ significantly in mean. For this analysis, the One-Way ANOVA was conducted to evaluate whether monthly content release volume significantly impacts subscriber churn in the subsequent month.
 
 The One-Way ANOVA test is defined as follows:
 - $H_0$ (Null Hypothesis): The volume of content additions does not affect customer retention. The mean subscriber churn rate is equal across months categorised by low, medium, and high release volumes ($\mu_{Low} = \mu_{Med} = \mu_{High}$).
@@ -188,7 +187,7 @@ To move beyond retrospective descriptive analysis, future iterations could imple
 
 Relying solely on broad categorical metadata (such as "Drama" or "Comedy") obscures subtle thematic shifts in catalogue composition. Applying text-mining algorithms to title synopses unlocks deeper thematic intelligence across the library.
 - Ingesting synopsis text using Latent Dirichlet Allocation (LDA) or Bidirectional Encoder Representations from Transformers (BERT) to extract high-frequency keywords, topic clusters, and semantic weights over time.
-- Evaluates whether Netflix strategically pivots towards specific psychological hooks (e.g. "dystopian", "nostalgia", "true-crime investigation") during periods of socio-economic stress, measuring audience relevance without requiring proprietary viewing metrics.
+- Evaluates whether Netflix strategically pivots towards specific psychological hooks (e.g., "dystopian", "nostalgia", "true-crime investigation") during periods of socio-economic stress, measuring audience relevance without requiring proprietary viewing metrics.
 
 <!--
  ```diff
