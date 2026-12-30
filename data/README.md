@@ -15,15 +15,15 @@ This document describes the source data, schema, and preprocessing plan for the 
 | --- | --- | --- |
 | `Show_Id` | Unique catalogue identifier | 7,787 unique IDs out of 7,789 rows (2 duplicate records to remove) |
 | `Category` | Content format | 5,379 Movies vs. 2,410 TV Shows |
-| `Title` | Release title | E.g., `3%`, `07:19`, `23:59`, `9`, `21`[cite: 3] |
-| `Director` | Director name(s) | Contains missing values (`NaN` in `s1`)[cite: 3] |
-| `Cast` | Principal cast | Contains missing values; comma-separated strings[cite: 3] |
-| `Country` | Production country/countries | Contains missing values; reports 681 unique strings due to comma-separated multi-country entries (vs. 195 commonly recognised countries, Worldometer, n.d.)[cite: 3] |
-| `Release_Date` | Date added/released | Contains missing values; stored as string/object (e.g., `August 14, 2020`)[cite: 3] |
-| `Rating` | Maturity/content rating | Contains missing values; 14 unique ratings (e.g., `TV-MA`, `R`, `PG-13`)[cite: 3] |
-| `Duration` | Runtime or season count | Stored as text (e.g., `4 Seasons`, `93 min`)[cite: 3] |
-| `Type` | Genre / catalogue tags | Referred to as `Genre` in analysis notes; predominantly comma-separated multi-value strings[cite: 3] |
-| `Description` | Synopsis text | Free-text summary[cite: 3] |
+| `Title` | Release title | E.g., `3%`, `07:19`, `23:59`, `9`, `21` |
+| `Director` | Director name(s) | Contains missing values (`NaN` in `s1`) |
+| `Cast` | Principal cast | Contains missing values; comma-separated strings |
+| `Country` | Production country/countries | Contains missing values; reports 681 unique strings due to comma-separated multi-country entries (vs. 195 commonly recognised countries, Worldometer, n.d.) |
+| `Release_Date` | Date added/released | Contains missing values; stored as string/object (e.g., `August 14, 2020`) |
+| `Rating` | Maturity/content rating | Contains missing values; 14 unique ratings (e.g., `TV-MA`, `R`, `PG-13`) |
+| `Duration` | Runtime or season count | Stored as text (e.g., `4 Seasons`, `93 min`) |
+| `Type` | Genre / catalogue tags | Referred to as `Genre` in analysis notes; predominantly comma-separated multi-value strings |
+| `Description` | Synopsis text | Free-text summary |
 
 ## Data Quality Findings & Cleaning Plan
 
