@@ -1,6 +1,6 @@
 # Dataset Overview - Netflix Catalogue EDA
 
-This document describes the source data, schema, and preprocessing plan for the Netflix catalogue exploratory data analysis (EDA) project.
+This document describes the source data and preprocessing plan for the Netflix catalogue exploratory data analysis (EDA) project.
 
 ## Structure & Shape
 
